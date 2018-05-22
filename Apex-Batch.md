@@ -45,4 +45,7 @@
 * Reschedule failed or cancelled batch jobs
 * Identify errors and call ISV
 
+
+Some Code: https://github.com/sfdc-alexwong/isv-batch-monitor
+
 Credits: Alex Wong - Senior ISV Technical Evangelist
